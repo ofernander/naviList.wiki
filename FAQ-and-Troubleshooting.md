@@ -38,14 +38,6 @@ A refresh or **Regenerate** rebuilds the playlist from its rules. Hand-added tra
 
 Navidrome and naviList need to share a folder. The folder naviList writes to (the **Output path** on the Settings page) must be the same folder as Navidrome's `PlaylistsPath`. See [[Navidrome Smart Playlists]].
 
-## An old playlist has no rules after a reset
-
-Playlists that were re-adopted from Navidrome after a database reset keep their tracks but not their rules. Open **Edit rules**, set them again and save. See [[Upgrading to 1.0]].
-
-## A playlist I deactivated is gone
-
-It was put back into Navidrome at startup. If Navidrome wasn't reachable then, it tries again on the next start. See [[Upgrading to 1.0]].
-
 ## Nothing happens when I sync
 
 Open the **Logs** page, set the level to **Debug**, repeat the action and look for lines from `sync`, `navidrome` or the service's name. The most common causes are a wrong URL, a wrong password and an unreachable server.
