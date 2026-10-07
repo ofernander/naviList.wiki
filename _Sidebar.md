@@ -3,7 +3,6 @@
 **Start**
 - [[Getting Started]]
 - [[Settings]]
-- [[Upgrading to 1.0]]
 
 **Building playlists**
 - [[Playlist Types]]
